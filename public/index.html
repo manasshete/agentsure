@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>AgentSure | Payment protection</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/dashboard.js"></script>
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><span class="mark" aria-hidden="true">A</span> AgentSure</div>
+    <span class="mode"><span></span> Local simulation</span>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">Agent payment protection</p>
+      <h1>Protected purchases</h1>
+      <p>Buy a price quote and see how a provider-backed guarantee covers stale data.</p>
+    </section>
+    <section class="metrics" aria-label="Demo balances">
+      <article><h2>Agent balance</h2><p><strong id="buyer">—</strong> <span>USDC</span></p></article>
+      <article><h2>Provider collateral</h2><p><strong id="collateral">—</strong> <span>USDC</span></p></article>
+      <article><h2>Total refunded</h2><p><strong id="refunded">—</strong> <span>USDC</span></p></article>
+    </section>
+    <div class="layout">
+      <section class="panel scenario">
+        <div class="section-title"><div><h2>Quote playground</h2><p>BTC / USD · Simulated data</p></div><span class="security" aria-hidden="true">✓</span></div>
+        <dl>
+          <div><dt>Price per request</dt><dd>0.50 USDC</dd></div>
+          <div><dt>Maximum quote age</dt><dd>60 seconds</dd></div>
+          <div><dt>Refund on violation</dt><dd>0.50 USDC</dd></div>
+        </dl>
+        <button data-scenario="fresh" class="primary">Buy fresh quote</button>
+        <button data-scenario="stale" class="secondary">Buy stale quote</button>
+        <p class="notice" role="status" id="notice">Select a quote to begin.</p>
+      </section>
+      <section class="panel activity">
+        <div class="section-title"><div><h2>Payment activity</h2><p>Policy decisions and simulated refunds</p></div><button id="reset" class="quiet">Reset demo</button></div>
+        <ul id="orders" class="orders" aria-label="Orders"></ul>
+        <p id="empty">Your purchases will appear here.</p>
+      </section>
+    </div>
+    <footer>Simulation balances are independent of Stellar Testnet.</footer>
+  </main>
+</body>
+</html>

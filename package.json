@@ -6,6 +6,7 @@
     "node": ">=24"
   },
   "scripts": {
+    "start": "node src/server.ts",
     "test": "node --test src/*.test.ts",
     "demo": "node --env-file-if-exists=.env src/demo.ts"
   },
