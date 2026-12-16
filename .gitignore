@@ -5,3 +5,4 @@ dist/
 !.env.example
 *.sqlite*
 target/
+/contracts/protection/test_snapshots/
